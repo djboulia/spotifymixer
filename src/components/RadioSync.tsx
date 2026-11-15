@@ -75,13 +75,13 @@ const radioStations: RadioStationResults[] = [
     playListId: "5lcRbHcmQBqskUgv0OxFW4",
     results: [],
   },
-  {
-    /* comment out during christmas season */
-    name: "Majic 105.7 (70s and 80s)",
-    stationId: "wmji-fm",
-    playListId: "3HV1ocKu6cYKaOEOn8kihh",
-    results: [],
-  },
+  // {
+  //   /* comment out during christmas season */
+  //   name: "Majic 105.7 (70s and 80s)",
+  //   stationId: "wmji-fm",
+  //   playListId: "3HV1ocKu6cYKaOEOn8kihh",
+  //   results: [],
+  // },
 ];
 
 export default function RadioSync() {
