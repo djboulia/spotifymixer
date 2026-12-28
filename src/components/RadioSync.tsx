@@ -37,20 +37,20 @@ const radioStations: RadioStationResults[] = [
   },
   {
     /* switch to holiday playlist during christmas season */
-    // name: "Mix 99.5",
-    name: "Mix 99.5 Holiday",
+    name: "Mix 99.5",
+    // name: "Mix 99.5 Holiday",
     stationId: "wmag-fm",
-    // playListId: "5ugQ31xoBaNmMIRFyyU5AQ", // Mix 99.5 (Non-Seasonal)
-    playListId: "5sbYeTzDkrwSmTMBCC16AC", // Christmas 99.5 (Nov-Dec 2023)
+    playListId: "5ugQ31xoBaNmMIRFyyU5AQ", // Mix 99.5 (Non-Seasonal)
+    // playListId: "5sbYeTzDkrwSmTMBCC16AC", // Christmas 99.5 (Nov-Dec 2023)
     results: [],
   },
-  // {
-  //   /* started mixing christmas music in with programming,comment out during christmas season */
-  //   name: "B93.9 (New Country)",
-  //   stationId: "wncb-fm",
-  //   playListId: "5t809aA0Wvd6qrSHj6RUZL",
-  //   results: [],
-  // },
+  {
+    /* started mixing christmas music in with programming,comment out during christmas season */
+    name: "B93.9 (New Country)",
+    stationId: "wncb-fm",
+    playListId: "5t809aA0Wvd6qrSHj6RUZL",
+    results: [],
+  },
   {
     name: "DC101 (Alternative Rock)",
     stationId: "wwdc-fm",
@@ -63,26 +63,26 @@ const radioStations: RadioStationResults[] = [
     playListId: "7nyvjPt084p4cY7BPucDiF",
     results: [],
   },
-  // {
-  //   /* comment out during christmas season */
-  //   name: "U100.9 (60s and 70s)",
-  //   stationId: "wiba-hd2",
-  //   playListId: "6ZPhEMCM684QeeHb86BXr1",
-  //   results: [],
-  // },
+  {
+    /* comment out during christmas season */
+    name: "U100.9 (60s and 70s)",
+    stationId: "wiba-hd2",
+    playListId: "6ZPhEMCM684QeeHb86BXr1",
+    results: [],
+  },
   {
     name: "BIG 95.7 (80s and 90s)",
     stationId: "writ-fm",
     playListId: "5lcRbHcmQBqskUgv0OxFW4",
     results: [],
   },
-  // {
-  //   /* comment out during christmas season */
-  //   name: "Majic 105.7 (70s and 80s)",
-  //   stationId: "wmji-fm",
-  //   playListId: "3HV1ocKu6cYKaOEOn8kihh",
-  //   results: [],
-  // },
+  {
+    /* comment out during christmas season */
+    name: "Majic 105.7 (70s and 80s)",
+    stationId: "wmji-fm",
+    playListId: "3HV1ocKu6cYKaOEOn8kihh",
+    results: [],
+  },
 ];
 
 export default function RadioSync() {
