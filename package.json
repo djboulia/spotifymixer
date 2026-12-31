@@ -6,13 +6,13 @@
   "scripts": {
     "build": "next build",
     "check": "next lint && tsc --noEmit",
-    "start:dev": "next dev --turbo",
+    "start:dev": "next dev -p 8888 --turbo",
     "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
     "format:write": "prettier --write \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
     "lint": "next lint",
     "lint:fix": "next lint --fix",
     "preview": "next build && next start",
-    "start": "next start",
+    "start": "next start -p 8888",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
