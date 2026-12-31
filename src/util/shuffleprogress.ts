@@ -1,5 +1,5 @@
 /**
- * Encapsulates the the status of a shuffle in progress.
+ * Encapsulates the status of a shuffle in progress.
  *
  * states:
  * inProgress - true or false.
